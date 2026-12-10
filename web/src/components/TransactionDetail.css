@@ -1,0 +1,15 @@
+.txn { max-width: 640px; margin: 2rem auto; padding: 1.5rem; border: 1px solid #ddd; border-radius: 8px; font-family: system-ui, sans-serif; }
+.txn__header { display: flex; justify-content: space-between; align-items: center; }
+.txn__header h2 { margin: 0; font-size: 1.25rem; }
+.txn__status { padding: .2rem .6rem; border-radius: 999px; background: #eee; text-transform: capitalize; font-size: .85rem; }
+.txn__status--paid, .txn__status--delivered { background: #d9f5df; }
+.txn__status--pending, .txn__status--shipped { background: #fff1c9; }
+.txn__status--cancelled, .txn__status--refunded { background: #fbd9d9; }
+.txn__meta, .txn__totals { display: grid; grid-template-columns: max-content 1fr; gap: .25rem 1rem; }
+.txn__meta dd, .txn__totals dd { margin: 0; }
+.txn__totals { margin-top: 1rem; justify-content: end; }
+.txn__totals dd { text-align: right; }
+.txn__items { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+.txn__items th, .txn__items td { padding: .4rem; border-bottom: 1px solid #eee; text-align: left; }
+.txn__items .num { text-align: right; }
+.grand { font-weight: 700; border-top: 1px solid #ccc; padding-top: .3rem; }
